@@ -1,0 +1,89 @@
+{
+  "project": "multi",
+  "goal": "상용 HW 제품 출시 (Codex 참고 버전)",
+  "updated_at": "2026-12-07",
+  "version": "README 기준 참고 스냅샷",
+  "assessment": "초기 잠정 평가: 0=입증되지 않음, 25=설계/부분 구현, 50=기능 구현·부분 검증, 75=핵심 회귀 검증 및 일부 실사용 확인 또는 품질 검증, 100=명시된 완료 기준 충족. 기존 저장소 문서 기반이며 새 테스트 실행은 아님. 가중치 변경은 사용자 승인 필요.",
+  "milestones": [
+    {
+      "id": "m01",
+      "name": "DSP 기본 엔진",
+      "weight": 5,
+      "progress": 50,
+      "criterion": "모듈형 DSP와 실시간 코어의 회귀 검증",
+      "evidence": "README.md: WAV I/O, 모듈형 효과 엔진 및 파라미터 시스템 구현; 실시간 코어 전체 검증 미확인"
+    },
+    {
+      "id": "m02",
+      "name": "드라이브·다이내믹스",
+      "weight": 10,
+      "progress": 50,
+      "criterion": "상용 목표 드라이브·컴프·게이트의 측정 및 실제 청취 검증",
+      "evidence": "README.md: Gain/Compressor/Gate, Hard/Soft Clipping 구현"
+    },
+    {
+      "id": "m03",
+      "name": "앰프 시뮬레이션",
+      "weight": 15,
+      "progress": 50,
+      "criterion": "상용 목표 앰프·캐비닛 모델의 측정·실제 DI 및 청취 검증",
+      "evidence": "README.md: Amp Sim v0.1 및 Cabinet IR 구현, 상용 품질 미검증"
+    },
+    {
+      "id": "m04",
+      "name": "공간계 및 기타 이펙터",
+      "weight": 15,
+      "progress": 50,
+      "criterion": "딜레이·리버브·모듈레이션·피치의 품질/부하/청취 검증",
+      "evidence": "README.md: modulation/delay/reverb 프로토타입 구현"
+    },
+    {
+      "id": "m05",
+      "name": "시그널 체인·프리셋",
+      "weight": 10,
+      "progress": 50,
+      "criterion": "체인·프리셋·자동화·호환성 및 호스트 검증",
+      "evidence": "README.md: effect chain, bypass/order/instance 구현; 완성 검증 미확인"
+    },
+    {
+      "id": "m06",
+      "name": "UI 디자인",
+      "weight": 5,
+      "progress": 0,
+      "criterion": "최종 디자인 적용 및 실제 사용자 조작 검증",
+      "evidence": "완료 근거 미확인"
+    },
+    {
+      "id": "m07",
+      "name": "SW 검증 및 출시",
+      "weight": 10,
+      "progress": 0,
+      "criterion": "Mac/Windows 호스트·안정성 검증 및 SW 배포",
+      "evidence": "완료 근거 미확인"
+    },
+    {
+      "id": "m08",
+      "name": "HW 설계 및 시제품",
+      "weight": 15,
+      "progress": 0,
+      "criterion": "ARM 타깃 선정·회로·기구·시제품 구현",
+      "evidence": "완료 근거 미확인"
+    },
+    {
+      "id": "m09",
+      "name": "HW 통합 및 검증",
+      "weight": 10,
+      "progress": 0,
+      "criterion": "실제 HW 오디오·실시간 부하·안전성·신뢰성 검증",
+      "evidence": "완료 근거 미확인"
+    },
+    {
+      "id": "m10",
+      "name": "최종 제품 출시",
+      "weight": 5,
+      "progress": 0,
+      "criterion": "판매 가능한 제품 출시",
+      "evidence": "완료 근거 미확인"
+    }
+  ]
+}
